@@ -23,5 +23,5 @@ view summaries, and store data permanently using file handling.
 ## ▶️ How to Run
 
 ```bash
-python "Expense Tracker1.py"
+python Expense Tracker1.py
 
