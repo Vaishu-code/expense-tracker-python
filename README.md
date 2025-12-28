@@ -20,4 +20,8 @@ view summaries, and store data permanently using file handling.
 
 ## ▶️ How to Run
 ```bash
-python expense_tracker.py
+## ▶️ How to Run
+
+```bash
+python "Expense Tracker1.py"
+
